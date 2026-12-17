@@ -18,7 +18,8 @@ python3 main.py   # writes /output/entry.png (JPEG bytes, 1024x1024)
 ```
 
 Standard library only, no network. The picture is embedded in `main.py` as
-base64 so the program is self-contained.
+base64 (a few long lines) so the program is self-contained; before writing,
+it verifies the JPEG markers and the 1 MiB gate limit.
 
 ## Layout
 
